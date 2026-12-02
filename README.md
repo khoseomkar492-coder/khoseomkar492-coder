@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Omkar 👋
 
-<!--
-**khoseomkar492-coder/khoseomkar492-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-year Information Technology Student
 
-Here are some ideas to get you started:
+I'm an aspiring Web Developer interested in building practical projects and solving problems through programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Currently strengthening my HTML, CSS and JavaScript skills.
+- 💻 Interested in Frontend and Full Stack Development.
+- 🛠️ Building projects to improve my practical knowledge.
+- 📚 Exploring programming, web technologies and databases.
+
+### 💻 Tech Stack
+
+**Languages:** Python (Basic), JavaScript, HTML, CSS
+
+**Database:** MySQL, MongoDB
+
+**Tools:** Git, GitHub, VS Code
+
+**Currently Learning:** React, Java
+
+### 📌 Featured Projects
+
+- **[FraudShield – Credit Card Fraud Detection](https://github.com/khoseomkar492-coder/credit-card-fraud-detection)**  
+  A machine learning project that detects potentially fraudulent credit card transactions using Random Forest.
+
+### 📫 Connect With Me
+- GitHub: [@khoseomkar492-coder](https://github.com/khoseomkar492-coder)
+
+---
+
+⭐ Thanks for visiting my profile!
